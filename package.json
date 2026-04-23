@@ -1,0 +1,21 @@
+{
+  "name": "balanza-server",
+  "version": "1.0.0",
+  "description": "Servidor HTTP para exponer datos de balanza industrial",
+  "main": "balanza-server.js",
+  "scripts": {
+    "start": "node balanza-server.js"
+  },
+  "keywords": [
+    "balanza",
+    "serial",
+    "http",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "serialport": "^12.0.0"
+  }
+}
